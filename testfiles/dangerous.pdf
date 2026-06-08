@@ -1,0 +1,6 @@
+import os
+
+print(os.chmod("src/port_listener.py", 0o777))
+
+if name == "__main__":
+    print("This is a dangerous script. Do not run it.")
