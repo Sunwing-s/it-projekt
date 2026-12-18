@@ -1,0 +1,4 @@
+# Externa biblotek som krävs för att köra verktyget
+
+pynput
+libusb-package
